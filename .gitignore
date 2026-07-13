@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv
+
+# macOS
+._*
+.DS_Store
+
+# Data (large / fetchable from the S3 link in the case PDF, see README)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Case statement (iFood recruiting material, not part of the deliverable)
+Case_Técnico_Data_Science_-_iFood.pdf
